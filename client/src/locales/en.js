@@ -6,8 +6,47 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget and review recommended purchase quantities',
+    budget: 'Budget',
+    selectedTotal: 'Selected Total',
+    remaining: 'Remaining Budget',
+    overBudget: 'Selected total exceeds the budget by {amount}. Reduce quantities or exclude items.',
+    empty: 'This budget is too low to fund any restocking. Increase the budget to see recommendations.',
+    noneNeeded: 'No restocking is needed at this time.',
+    loadError: 'Failed to load recommendations',
+    table: {
+      include: 'Include',
+      item: 'Item',
+      trend: 'Trend',
+      onHand: 'On Hand',
+      forecast: 'Forecast',
+      shortfall: 'Shortfall',
+      unitCost: 'Unit Cost',
+      quantity: 'Quantity',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    days: '{count} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    orderError: 'Failed to place order. Please try again.',
+    confirmation: {
+      title: 'Order placed',
+      orderNumber: 'Order number',
+      total: 'Total',
+      leadTime: 'Lead time',
+      expectedDelivery: 'Expected delivery',
+      viewOrders: 'View in Orders',
+      dismiss: 'Dismiss'
+    }
   },
 
   // Dashboard
@@ -106,6 +145,19 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      orderNumber: 'Order #',
+      submittedDate: 'Submitted',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status',
+      days: '{count} days',
+      loadError: 'Failed to load submitted orders'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
